@@ -1,6 +1,6 @@
-# PIC16F627A LED Control Project
+# PIC16F627A Assembly Project
 
-A button-controlled LED pattern system for PIC16F627A microcontroller.
+A PIC16F627A assembly project implementing button-controlled LED patterns. Features 4-button input control for different LED display patterns including clear, alternating, and all-on modes.
 
 ![Project Screenshot](image.png)
 
