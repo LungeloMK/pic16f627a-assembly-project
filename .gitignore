@@ -36,3 +36,10 @@ Thumbs.db
 *.bak
 *.swp
 *~.nib
+
+# Keep important project files
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.pdf

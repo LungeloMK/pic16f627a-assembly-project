@@ -2,6 +2,8 @@
 
 A button-controlled LED pattern system for PIC16F627A microcontroller.
 
+![Project Screenshot](image.png)
+
 ## Project Description
 
 This project implements a simple LED control system using assembly language for the PIC16F627A microcontroller. The system responds to button inputs to control different LED patterns.
