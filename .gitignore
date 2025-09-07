@@ -1,0 +1,38 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# Debug files
+*.err
+*.lst
+
+# IDE specific files
+*.mcp
+*.mcw
+*.mcs
+*.cof
+*.map
+*.hex
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE backup files
+*.bak
+*.swp
+*~.nib
